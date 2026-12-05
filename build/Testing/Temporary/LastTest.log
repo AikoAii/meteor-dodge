@@ -1,0 +1,18 @@
+Start testing: Dec 04 16:14 WIB
+----------------------------------------------------------
+1/1 Testing: self_test
+1/1 Test: self_test
+Command: "/home/chikochi/Projects/gamememe/build/meteor_dodge_test"
+Directory: /home/chikochi/Projects/gamememe/build
+"self_test" start time: Dec 04 16:14 WIB
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"self_test" end time: Dec 04 16:14 WIB
+"self_test" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 04 16:14 WIB
